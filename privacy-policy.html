@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TrainHard — Política de Privacidad / Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #080808;
+      --card: #12151a;
+      --border: #262b34;
+      --gold: #fcbf49;
+      --crimson: #d90429;
+      --cyan: #00e5ff;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 64px;
+    }
+    .container {
+      max-width: 840px;
+      margin: 0 auto;
+    }
+    header {
+      border-bottom: 2px solid var(--crimson);
+      padding-bottom: 18px;
+      margin-bottom: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.85rem;
+      letter-spacing: 1px;
+      color: var(--gold);
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-top: 4px;
+    }
+    .lang-nav a {
+      display: inline-block;
+      padding: 7px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.85rem;
+      margin-left: 6px;
+    }
+    .lang-nav a:hover {
+      background: var(--gold);
+      color: #080808;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px 24px;
+      margin-bottom: 20px;
+    }
+    h2 {
+      color: var(--gold);
+      margin-top: 0;
+      font-size: 1.3rem;
+      border-left: 4px solid var(--crimson);
+      padding-left: 10px;
+    }
+    h3 {
+      color: var(--cyan);
+      margin-bottom: 6px;
+      font-size: 1.05rem;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(252, 191, 73, 0.14);
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+    a { color: var(--cyan); }
+    hr.section-split {
+      border: 0;
+      border-top: 1px solid var(--border);
+      margin: 40px 0;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 36px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>🎸 TRAINHARD</h1>
+        <div class="subtitle">Política de Privacidad · Privacy Policy — Última actualización / Last updated: 2026-12-06</div>
+      </div>
+      <nav class="lang-nav" aria-label="Selector de idioma">
+        <a href="#es">🇪🇸 Español</a>
+        <a href="#en">🇺🇸 English</a>
+      </nav>
+    </header>
+
+    <!-- ==================== ESPAÑOL ==================== -->
+    <section id="es">
+      <div class="card">
+        <span class="badge">🇪🇸 VERSIÓN EN ESPAÑOL</span>
+        <h2>1. Resumen General</h2>
+        <p>
+          <strong>TrainHard</strong> (paquete <code>com.couchchido.calistenia</code>) es una aplicación de entrenamiento de calistenia diseñada con filosofía <strong>offline-first</strong>. No exigimos crear cuentas de usuario ni operamos servidores propios para almacenar tus rutinas o entrenamientos.
+        </p>
+
+        <h3>📷 2. Uso de la Cámara y Detección de Postura en Tiempo Real (100% en Dispositivo)</h3>
+        <ul>
+          <li>El permiso <code>android.permission.CAMERA</code> es <strong>estrictamente opcional</strong> y solo se utiliza cuando el usuario abre voluntariamente el modo <em>Cámara IA</em> para contar repeticiones o segundos isométricos manos libres.</li>
+          <li>Los fotogramas de video se analizan <strong>exclusivamente en la memoria RAM local del teléfono en tiempo real</strong> mediante el SDK <em>Google ML Kit Pose Detection</em> integrado en el dispositivo.</li>
+          <li><strong>TrainHard jamás graba, guarda en disco, almacena ni transmite fotografías, videos ni datos biométricos</strong> a ningún servidor propio ni externo. Al cerrar el diálogo de Cámara IA, el flujo de cámara se libera de inmediato.</li>
+        </ul>
+
+        <h3>💾 3. Almacenamiento Local de Progreso y Respaldos JSON</h3>
+        <ul>
+          <li>Tu apodo opcional, rutinas semanales, sesiones, repeticiones, récords, niveles RPG e imágenes de referencia seleccionadas manualmente desde tu galería se almacenan <strong>únicamente de forma local en tu dispositivo</strong> (base de datos SQLite/Room privada).</li>
+          <li>La función <em>Exportar / Cargar Partida JSON</em> guarda o lee el archivo directamente en la carpeta local que tú elijas mediante el selector seguro del sistema Android (Storage Access Framework), sin pasar por servidores externos.</li>
+          <li>Puedes eliminar absolutamente todos tus datos locales en cualquier momento desde <strong>Ajustes → Zona de Peligro → Reiniciar Todo el Avance</strong> o desinstalando la aplicación.</li>
+        </ul>
+
+        <h3>📢 4. Publicidad (Google AdMob, AD_ID y Consentimiento UMP)</h3>
+        <ul>
+          <li>Para mantener la versión gratuita, TrainHard integra el SDK oficial <strong>Google Mobile Ads (AdMob)</strong> y la plataforma de consentimiento <strong>Google User Messaging Platform (UMP)</strong>.</li>
+          <li>Con tu consentimiento cuando la normativa aplicable (como RGPD/EEE, Reino Unido o leyes estatales) lo requiera, Google AdMob puede recopilar y procesar el identificador de publicidad de Android (<code>com.google.android.gms.permission.AD_ID</code>), dirección IP aproximada, interacciones con anuncios y datos básicos de diagnóstico/rendimiento del dispositivo para mostrar anuncios no invasivos y prevenir fraude.</li>
+          <li>Puedes revisar o modificar tus preferencias de consentimiento en cualquier momento desde <strong>Ajustes → Opciones de privacidad de anuncios</strong> (cuando sea aplicable en tu región) o restablecer/eliminar tu ID de publicidad en los Ajustes de Google de tu teléfono Android.</li>
+          <li>Si adquieres el <strong>Pase Leyenda (Cero Anuncios)</strong>, la aplicación desactiva por completo todas las solicitudes y visualizaciones de anuncios.</li>
+          <li>Consulta la Política de Privacidad de Google en: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a>.</li>
+        </ul>
+
+        <h3>💳 5. Compras Integradas (Google Play Billing)</h3>
+        <ul>
+          <li>Las compras opcionales para eliminar anuncios (suscripción mensual <code>remove_ads_monthly</code> o pago único de por vida <code>remove_ads_lifetime</code>) son procesadas de forma íntegra y segura por <strong>Google Play Billing</strong>.</li>
+          <li>TrainHard no recibe, procesa ni almacena datos de tarjetas bancarias ni métodos de pago; únicamente recibe de Google Play el token de confirmación para activar tu estado sin anuncios en el dispositivo.</li>
+        </ul>
+
+        <h3>👶 6. Privacidad de Menores y Contacto</h3>
+        <p>
+          TrainHard está dirigida a público general interesado en el acondicionamiento físico y no recopila intencionalmente información personal de menores de 13 años. Si tienes dudas sobre esta Política de Privacidad, puedes contactarnos a través del repositorio oficial del proyecto: <a href="https://github.com/abelzapien/TrainHard/issues" target="_blank" rel="noopener">github.com/abelzapien/TrainHard</a>.
+        </p>
+      </div>
+    </section>
+
+    <hr class="section-split" />
+
+    <!-- ==================== ENGLISH ==================== -->
+    <section id="en">
+      <div class="card">
+        <span class="badge">🇺🇸 ENGLISH VERSION</span>
+        <h2>1. Overview</h2>
+        <p>
+          <strong>TrainHard</strong> (package <code>com.couchchido.calistenia</code>) is an <strong>offline-first</strong> calisthenics workout tracker. We do not require user accounts and we do not operate backend servers to collect or store your workout history.
+        </p>
+
+        <h3>📷 2. Camera Usage &amp; Real-Time AI Pose Detection (100% On-Device)</h3>
+        <ul>
+          <li>The <code>android.permission.CAMERA</code> permission is <strong>strictly optional</strong> and is only used when you explicitly open the <em>AI Camera</em> mode for hands-free rep or isometric counting.</li>
+          <li>Camera frames are processed <strong>100% locally in volatile device memory (RAM) in real time</strong> using the on-device <em>Google ML Kit Pose Detection</em> library.</li>
+          <li><strong>TrainHard never records, saves to disk, stores, or transmits photos, videos, or facial/biometric data</strong> to any server. As soon as you close the AI Camera dialog, the camera stream stops immediately.</li>
+        </ul>
+
+        <h3>💾 3. Local Workout Data &amp; JSON Backups</h3>
+        <ul>
+          <li>Your optional nickname, weekly routines, workout sessions, rep logs, personal records, RPG progression, and optional gallery reference images are stored <strong>exclusively locally on your device</strong> inside the app's private storage.</li>
+          <li>The <em>Export / Restore JSON Save</em> feature writes to or reads from the file location you explicitly pick via Android's system file picker without uploading anything to external servers.</li>
+          <li>You can permanently erase all local data at any time via <strong>Settings → Danger Zone → Reset All Progress</strong> or by uninstalling the app.</li>
+        </ul>
+
+        <h3>📢 4. Advertising (Google AdMob, AD_ID &amp; UMP Consent)</h3>
+        <ul>
+          <li>To support the free version of the app, TrainHard uses <strong>Google Mobile Ads (AdMob)</strong> and <strong>Google User Messaging Platform (UMP)</strong>.</li>
+          <li>Subject to your consent where required by applicable privacy laws (such as GDPR in the EEA/UK), Google AdMob may collect and process the Android Advertising ID (<code>com.google.android.gms.permission.AD_ID</code>), coarse IP-based location, ad interaction signals, and basic device/crash diagnostics to serve non-intrusive ads and prevent fraud.</li>
+          <li>You can review or withdraw ad consent at any time under <strong>Settings → Ad privacy options</strong> (where applicable) or delete/reset your Advertising ID in your Android device's Google Settings.</li>
+          <li>Upgrading to the <strong>Legend Pass (Ad-Free)</strong> permanently disables ad requests in the app.</li>
+          <li>Learn more in Google's Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a>.</li>
+        </ul>
+
+        <h3>💳 5. In-App Purchases (Google Play Billing)</h3>
+        <ul>
+          <li>Optional ad-removal purchases (monthly subscription <code>remove_ads_monthly</code> or one-time lifetime unlock <code>remove_ads_lifetime</code>) are processed securely and exclusively by <strong>Google Play Billing</strong>.</li>
+          <li>TrainHard never accesses or stores your credit card or billing details; it only verifies Google Play purchase tokens to keep your ad-free entitlement active offline and online.</li>
+        </ul>
+
+        <h3>👶 6. Children's Privacy &amp; Contact</h3>
+        <p>
+          TrainHard does not knowingly collect personal information from children under 13. For any privacy questions or requests, please reach out via our official repository: <a href="https://github.com/abelzapien/TrainHard/issues" target="_blank" rel="noopener">github.com/abelzapien/TrainHard</a>.
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      © 2026 TrainHard · Calisthenics Cluster Edition
+    </footer>
+  </div>
+</body>
+</html>
